@@ -1,0 +1,100 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "Arial";
+    font-size: 11px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background-color: rgba(18, 18, 18, 0.9); /* Negro uniforme de cazador */
+    border-bottom: 3px solid #E63946; /* El filo de la Nichirin */
+    color: #ffffff;
+}
+
+/* --- WORKSPACES --- */
+#workspaces button {
+    padding: 0 5px;
+    color: #F9C74F; 
+}
+
+#workspaces button.active {
+    color: #121212;
+    background: linear-gradient(45deg, #E63946, #F3722C); /* Degradado de llama */
+    border-radius: 5px;
+    box-shadow: 0 0 10px #F3722C;
+}
+
+/* --- MÓDULOS CON DEGRADADO (DERECHA) --- */
+
+/* Estilo base para los módulos de la derecha */
+#pulseaudio, #backlight, #network, #battery, #cpu, #clock {
+    padding: 0 15px;
+    margin: 5px 3px;
+    background-color: #121212;
+    border: 1px solid;
+    border-radius: 8px;
+    /* Efecto de resplandor sutil */
+    text-shadow: 0 0 5px rgba(243, 114, 44, 0.6); 
+}
+
+/* Aplicando los colores de la llama */
+
+#pulseaudio { 
+    color: #E63946; 
+    border-color: #E63946; 
+}
+
+#backlight { 
+    color: #F3722C; 
+    border-color: #F3722C; 
+}
+
+#network { 
+    color: #F9C74F; 
+    border-color: #F9C74F; 
+}
+
+#battery { 
+    color: #F9C74F; 
+    border-color: #F9C74F; 
+}
+
+#cpu {
+    color: #ffffff;
+    /* Degradado de fondo para el CPU */
+    background: linear-gradient(45deg, #E63946, #F3722C);
+    border: none;
+    color: #121212;
+}
+
+#clock { 
+    color: #F9C74F; 
+    border-color: #F3722C;
+}
+
+/* --- BOTÓN DE ACCIÓN (PODER) --- */
+#custom-power {
+    padding: 0 15px;
+    margin: 5px 3px;
+    border-radius: 8px;
+    color: #ffffff;
+    /* Degradado intenso para el botón de apagado */
+    background: linear-gradient(45deg, #94111a, #E63946);
+    font-size: 14px;
+}
+
+#custom-power:hover {
+    background: linear-gradient(45deg, #E63946, #F9C74F);
+    color: #121212;
+}
+
+/* --- AJUSTES DE TAMAÑO E ICONOS --- */
+#workspaces button, #clock, #pulseaudio, #network, #backlight, #battery, #cpu {
+    font-size: 13px; 
+    text-shadow: 0 0 5px #F3722C;
+}
+
+/* Animación para batería baja */
+#battery.warning:not(.charging) {
+    background: linear-gradient(45deg, #ff0000, #121212);
+    color: white;
+}
