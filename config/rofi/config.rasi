@@ -1,0 +1,67 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    display-drun: " ";
+    drun-display-format: "{icon} {name}";
+    font: "JetBrainsMono Nerd Font 11";
+}
+
+@theme "/dev/null"
+
+* {
+    bg: #0a0a0f;
+    fg: #cdd6f4;
+    accent: #89b4fa;
+    gold: #f9e2af;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    background-color: @bg;
+    border: 1px;
+    border-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    width: 35%;
+}
+
+mainbox {
+    padding: 15px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    background-color: #181825;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 0 0 10px 0;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @gold;
+}
+
+entry {
+    placeholder: "Explorar sistemas...";
+    placeholder-color: #585b70;
+}
+
+listview {
+    lines: 7;
+    fixed-height: false;
+}
+
+element {
+    padding: 8px;
+    spacing: 10px;
+}
+
+element selected {
+    background-color: @accent;
+    text-color: #11111b;
+    border-radius: 4px;
+}
+
+element-icon { size: 24px; }
+element-text { vertical-align: 0.5; }
